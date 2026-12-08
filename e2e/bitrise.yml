@@ -119,7 +119,6 @@ workflows:
         - certificate_url: $BLTD_APPLE_CERTIFICATE_URL_LIST
         - certificate_passphrase: $BLTD_APPLE_CERTIFICATE_PASSPHRASE_LIST
         - provisioning_profile_url: $BLTD_PROVISIONING_PROFILE_URL_LIST
-        - install_defaults: "no"
     - path::./:
         title: Step Test - Multi Target API Key auto signing
         inputs:
@@ -204,7 +203,6 @@ workflows:
         - certificate_url: $BLTD_APPLE_CERTIFICATE_URL_LIST
         - certificate_passphrase: $BLTD_APPLE_CERTIFICATE_PASSPHRASE_LIST
         - provisioning_profile_url: $BLTD_PROVISIONING_PROFILE_URL_LIST
-        - install_defaults: "no"
     - path::./:
         title: Step Test - iOS archive
         inputs:
